@@ -1,1 +1,1 @@
-Welcome to the The-PlugBot wiki!
+MOVED TO https://github.com/redteamsecurity
